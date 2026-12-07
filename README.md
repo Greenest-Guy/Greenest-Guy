@@ -66,4 +66,4 @@ Greenest-Guy@kali:~$
 
 # ☎️ Contact
 ### Discord - 00ff00guy
-### Email - 00FF00guy (at) proton (dot) me
+### Email - imgreen (at) umich (dot) edu
